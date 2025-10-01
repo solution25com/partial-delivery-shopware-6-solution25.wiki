@@ -4,7 +4,6 @@ Welcome to the Wiki page of the Shopware plugin for Partial Delivery.
 
 ## Installation
 * [Installation & Activation](./Installation-&-Activation) <br>
-* [Shopware Store](./Shopware-Store) <br>
 
 ## Configuration
 * [Plugin Configuration](./Plugin-Configuration)
@@ -14,6 +13,4 @@ Welcome to the Wiki page of the Shopware plugin for Partial Delivery.
 
 
 ## Help
-* [Troubleshooting](./Troubleshooting) <br>
-* [FAQ](./FAQ)<br>
 * [Support](./Support)<br>
