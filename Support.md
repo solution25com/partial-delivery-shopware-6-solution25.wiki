@@ -1,4 +1,4 @@
-### If you need assistance with installing, configuring, or troubleshooting the Partial Delivery plugin, feel free to reach out to us.
+#### If you need assistance with installing, configuring, or troubleshooting the Partial Delivery plugin, feel free to reach out to us.
 
 ## Support & Contact
 
